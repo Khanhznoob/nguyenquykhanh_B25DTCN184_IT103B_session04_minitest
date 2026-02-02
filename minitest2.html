@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Minitest</title>
+  </head>
+  <body>
+    <h1>Câu 2</h1>
+    <script>
+      console.log("Câu 2: ");
+      for (let num = 1; num <= 50; num++) {
+        if (num % 3 === 0 && num % 5 === 0) {
+          console.log("FizzBuzz");
+        } else if (num % 5 === 0) {
+          console.log("Buzz");
+        } else if (num % 3 === 0) {
+          console.log("Fizz");
+        } else {
+          console.log(num);
+        }
+      }
+      let sumFizz = 0;
+      for (let i = 1; i <= 50; i++) {
+        if (i % 3 === 0 && i % 5 !== 0) {
+          sumFizz += i;
+        }
+      }
+      console.log("Tổng các số chia hết cho 3 từ 1 đến 50 là:", sumFizz);
+    </script>
+  </body>
+</html>
